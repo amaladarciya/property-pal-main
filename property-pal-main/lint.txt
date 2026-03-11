@@ -1,0 +1,12 @@
+﻿
+D:\property-pal-main (1)\property-pal-main\src\components\ui\command.tsx
+  24:11  error  An interface declaring no members is equivalent to its supertype  @typescript-eslint/no-empty-object-type
+
+D:\property-pal-main (1)\property-pal-main\src\components\ui\textarea.tsx
+  5:18  error  An interface declaring no members is equivalent to its supertype  @typescript-eslint/no-empty-object-type
+
+D:\property-pal-main (1)\property-pal-main\tailwind.config.ts
+  103:13  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+Γ£û 3 problems (3 errors, 0 warnings)
+
